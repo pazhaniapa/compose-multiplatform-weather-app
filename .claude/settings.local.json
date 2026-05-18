@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(./gradlew clean:*)",
+      "Bash(./gradlew build:*)",
+      "Bash(keytool:*)",
+      "Bash(export KEYSTORE_PATH=\"release.jks\":*)",
+      "Bash(export KEYSTORE_PASSWORD=\"weather123\")",
+      "Bash(export KEY_ALIAS=\"weather-app-key\")",
+      "Bash(export KEY_PASSWORD=\"weather123\")",
+      "Bash(./gradlew:*)",
+      "Bash(../gradlew assembleRelease bundleRelease)",
+      "Bash(find:*)"
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+TEAM_ID=
+
+PRODUCT_NAME=compose-multiplatfrom-weather-app
+PRODUCT_BUNDLE_IDENTIFIER=com.palmah.cmp.weatherapp.compose-multiplatfrom-weather-app$(TEAM_ID)
+
+CURRENT_PROJECT_VERSION=1
+MARKETING_VERSION=1.0

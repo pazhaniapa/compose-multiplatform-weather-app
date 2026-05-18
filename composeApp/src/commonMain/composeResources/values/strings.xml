@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">WeatherApp</string>
+    <string name="filter_title">Filters</string>
+    <string name="apply_button">Apply</string>
+    <string name="welcome_message">Welcome, %s!</string>
+    <string name="temp_value">%1$s °C</string>
+    <string name="wind_speed_value">%1$s km/h</string>
+    <string name="humidity_value">%1$s%%</string>
+    <string name="pressure_value">%1$s hPa</string>
+    <string name="visibility_value">%1$s km</string>
+    <string name="not_available">N/A</string>
+    <string name="last_updated_seconds_value">%1$s seconds ago</string>
+    <string name="last_updated_minutes_value">%1$s minutes ago</string>
+    <string name="last_updated_hours_value">%1$s hours ago</string>
+    <string name="last_updated_on">Last updated on %1$s</string>
+    <string name="not_available_text">Not Available</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="weather_info">Weather Info</string>
+    <string name="apply_filters">Apply Filters</string>
+</resources>
